@@ -5,9 +5,9 @@ Proyecto 8 de la guía: *Analizador de espectro por bandas*.
 
 | Integrante | Carné | Usuario de GitHub |
 | --- | --- | --- |
-| José Roberto Martínez Pérez | MP21075 | @robertomartínez-code |
-| Gerson Gustavo Escalante García | EG21017 | @[usuario] |
-| Alex Francisco Deleon Reyes | DR20018 | @[usuario] |
+| José Roberto Martínez Pérez | MP21075 | robertomartínez-code |
+| Gerson Gustavo Escalante García | EG21017 | alexredeleon45-pixel |
+| Alex Francisco Deleon Reyes | DR20018 | ggeg2711 |
 
 ## Qué hace
 
