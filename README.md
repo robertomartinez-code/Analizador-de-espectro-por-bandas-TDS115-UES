@@ -21,7 +21,7 @@ audio WAV (48 kHz, 16 bits, mono) → bloques N = 4096, 50 % → ventana → rff
 
 1. Simular la FFT por bloques y la agrupación en 8 bandas: al menos 95 % de 40 tonos de prueba (5 por banda) asignados a la banda correcta.
 2. Demostrar que la ventana de Hann reduce la fuga espectral en al menos 15 dB respecto a la rectangular.
-3. Procesar al menos una grabación real y validarla con dos mediciones:
+3. Procesar al menos una grabación real y validarla con dos mediciones;
    - niveles por banda frente a un banco de filtros Butterworth de octava de scipy (diferencia menor a 1,5 dB);
    - frecuencia del pico dominante frente al analizador de espectro de Audacity (±1 componente, ±11,7 Hz).
 
