@@ -1,7 +1,7 @@
 # Analizador de espectro por bandas de octava en Python
 
 Proyecto final de **Tratamiento Digital de Señales (TDS115)**, Escuela de Ingeniería Eléctrica, FIA, Universidad de El Salvador, ciclo II-2026.
-Proyecto 8 de la guía: *Analizador de espectro por bandas*.
+Proyecto 8: *Analizador de espectro por bandas*.
 
 | Integrante | Carné | Usuario de GitHub |
 | --- | --- | --- |
