@@ -72,7 +72,7 @@ def graficar(m1, nombre, ruta):
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawTextHelpFormatter)
-    ap.add_argument("audio", help="WAV mono 48 kHz / 16 bits de la grabación")
+    ap.add_argument("audio", help="WAV de la grabación (mono o estéreo; el estéreo se promedia a mono)")
     ap.add_argument("--silencio", help="WAV con ~10 s de silencio del lugar")
     ap.add_argument("--pico-ref", type=float,
                     help="frecuencia del pico medida con Audacity/celular [Hz]")

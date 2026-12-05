@@ -1,0 +1,51 @@
+{
+  "_comentario": "Configuración de la Fase 3: edite este archivo, no el código. 'silencio': grabaciones de silencio que fijan el piso de ruido (se usa el más alto por banda). 'pico_ref_hz': valor conocido (por ejemplo, un tono generado). 'audacity_hz': pico que mide el equipo con Audacity (Analyze > Plot Spectrum, Spectrum, tamaño 4096, ventana Hann); mientras sea null la Medición 2 de ese audio queda PENDIENTE. 'mide_pico' en false: señal de banda ancha (música, tráfico) con pico dominante ambiguo; la Medición 2 solo se evalúa si se escribe una referencia.",
+  "audios": [
+    {
+      "nombre": "S3_1khz",
+      "archivo": "audio/S3_1khz.wav",
+      "silencio": [
+        "audio/S3_silencio.wav"
+      ],
+      "descripcion": "Tono de 1 kHz (señal 3)",
+      "pico_ref_hz": 1000.0,
+      "audacity_hz": null,
+      "mide_pico": true
+    },
+    {
+      "nombre": "S4_zumbido",
+      "archivo": "audio/S4_zumbido.wav",
+      "silencio": [
+        "audio/S4_silencio.wav"
+      ],
+      "descripcion": "Zumbido de equipo (señal 4)",
+      "pico_ref_hz": null,
+      "audacity_hz": null,
+      "mide_pico": true
+    },
+    {
+      "nombre": "S5_musica",
+      "archivo": "audio/S5_musica.wav",
+      "silencio": [
+        "audio/S3_silencio.wav",
+        "audio/S4_silencio.wav"
+      ],
+      "descripcion": "Música (señal 5)",
+      "pico_ref_hz": null,
+      "audacity_hz": null,
+      "mide_pico": false
+    },
+    {
+      "nombre": "S5_trafico",
+      "archivo": "audio/S5_trafico.wav",
+      "silencio": [
+        "audio/S3_silencio.wav",
+        "audio/S4_silencio.wav"
+      ],
+      "descripcion": "Tráfico vehicular (señal 5)",
+      "pico_ref_hz": null,
+      "audacity_hz": null,
+      "mide_pico": false
+    }
+  ]
+}

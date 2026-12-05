@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# Los audios de la Fase 3 (audio/S*.wav) SÍ se suben al repositorio para poder
+# reproducir las mediciones. Solo se ignoran los audios sintéticos de prueba,
+# que se regeneran con `python generar_demo.py`.
+audio/demo_*.wav
