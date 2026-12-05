@@ -178,7 +178,6 @@ Analizador-de-espectro-por-bandas-TDS115-UES/
 ├── audio/             grabaciones WAV de la Fase 3 y su descripción
 ├── figuras/           gráficas para el artículo
 ├── tablas/            resultados en CSV
-├── docs/              resultados_fase3.md, guion del video y la defensa, y los PDF entregados
 └── .github/workflows/ ejecución automática de pruebas y simulaciones
 ```
 
