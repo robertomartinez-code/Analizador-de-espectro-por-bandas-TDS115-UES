@@ -1,0 +1,5 @@
+audio,f_componente_hz,f_interpolada_hz,f_scipy_mismo_N_hz,f_scipy_fina_hz,prominencia_dB,referencia,f_ref_hz,error_hz,error_componentes,estado
+S3_1khz,996.09,1000.18,1000.18,1000.01,26.17,valor conocido,1000.00,-3.91,-0.33,CUMPLE
+S4_zumbido,140.62,138.75,138.75,146.65,0.72,-,-,-,-,PENDIENTE (falta Audacity)
+S5_musica,1957.03,1962.56,1962.56,1128.62,0.35,-,-,-,-,NO APLICA (banda ancha)
+S5_trafico,1101.56,1100.86,1100.86,3133.38,0.47,-,-,-,-,NO APLICA (banda ancha)
